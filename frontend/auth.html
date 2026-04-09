@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login / Create Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <h2 id="formTitle">Login</h2>
+
+    <!-- USERNAME -->
+    <input type="text" id="username" placeholder="Enter Username" required>
+
+    <!-- PASSWORD -->
+    <input type="password" id="password" placeholder="Enter Password" required>
+
+    <!-- CONFIRM PASSWORD (ONLY FOR SIGNUP) -->
+    <input type="password" id="confirmPassword" placeholder="Confirm Password" style="display:none;">
+
+    <!-- BUTTON -->
+    <button id="mainBtn" onclick="handleAuth()">Login</button>
+
+    <!-- SWITCH LINK -->
+    <p id="toggleText">
+        Don't have an account?
+        <a href="#" onclick="toggleForm()">Create Account</a>
+    </p>
+
+    <p id="msg"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

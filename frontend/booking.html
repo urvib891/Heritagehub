@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title><u>Ticket Booking</u></title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="heritage.html">
+</head>
+
+<body>
+    <header>
+    <h1>Heritage hub booking</h1>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+    <nav>
+        <a href="mybookings.html">My Bookings</a>
+        <a href="index.html">Home</a>
+        <a href="heritage.html">Places</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+<button onclick="window.location.href='mybookings.html'">
+    View My Bookings
+</button>
+<form onsubmit="submitform(event)">
+    <h2>User Informatiomn</h2>
+        <label for="name"></label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+        <label for="email"></label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+        <label for="phone"></label> 
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+        <h2><u>travel details</u></h2>
+        <label>select place</label>
+        <select id="place">
+            <option value="somnath temple">Somnath Temple</option>
+            <option value="girnar hills">Girnar Hills</option>
+            <option value="gir national park">Gir National Park</option>
+            <option value="ahmedabad heritage walk">Ahmedabad Heritage Walk</option>
+            <option value="dwarkadhish temple">Dwarkadhish Temple</option>
+            <option value="rani ki vav">Rani Ki Vav</option>
+            <option value="champaner-pavagadh archaeological park">Champaner-Pavagadh Archaeological Park</option>
+            <option value="dholavira">Dholavira</option>
+            <option value="laxmi vilas palace">Laxmi Vilas Palace</option>
+            <option value="adalaj stepwell">Adalaj Stepwell</option>
+        </select><br><br>
+        <label for="date">Select date of visit</label>
+        <input type="date" id="date" name="date" required><br><br>
+        <h2><u> booking options</u></h2>
+        <div class="checkbox-group">
+            <label><input type="checkbox" id="Hotel"> Book Hotel</label>
+            <label><input type="checkbox" id="Guide"> Book Guide</label>
+            <label><input type="checkbox" id="Taxi"> Book Taxi</label>
+        </div>
+
+        <div id="hotelOptions" class="option-group" style="display:none; margin-top: 15px;">
+            <label for="hotelSelect">Select Hotel</label>
+            <select id="hotelSelect">
+                <option value="Somnath Premier Hotel">Somnath Premier Hotel</option>
+                <option value="Girnar Valley Retreat">Girnar Valley Retreat</option>
+                <option value="Gir Safari Lodge">Gir Safari Lodge</option>
+                <option value="Heritage Walk Inn">Heritage Walk Inn</option>
+                <option value="Rani Ki Vav Resort">Rani Ki Vav Resort</option>
+                <option value="Stepwell Heritage Hotel">Stepwell Heritage Hotel</option>
+                <option value="Champaner Palace Hotel">Champaner Palace Hotel</option>
+                <option value="Dholavira Desert Camp">Dholavira Desert Camp</option>
+                <option value="Laxmi Vilas Heritage Hotel">Laxmi Vilas Heritage Hotel</option>
+                <option value="Adalaj Stepwell Resort">Adalaj Stepwell Resort</option>
+            </select>
+        </div>
+
+        <div id="guideOptions" class="option-group" style="display:none; margin-top: 15px;">
+            <label for="guideSelect">Select Guide</label>
+            <select id="guideSelect">
+                <option value="Local Heritage Guide">Local Heritage Guide</option>
+                <option value="Historical Expert">Historical Expert</option>
+                <option value="Wildlife Guide">Wildlife Guide</option>
+                <option value="Cultural Tour Guide">Cultural Tour Guide</option>
+            </select>
+        </div>
+
+        <div id="taxiOptions" class="option-group" style="display:none; margin-top: 15px;">
+            <label for="taxiSelect">Select Taxi Type</label>
+            <select id="taxiSelect">
+                <option value="Sedan">Sedan</option>
+                <option value="SUV">SUV</option>
+                <option value="Tempo Traveller">Tempo Traveller</option>
+                <option value="Luxury Cab">Luxury Cab</option>
+            </select>
+        </div>
+
+        <div class="option-group" style="margin-top: 15px;">
+            <label for="persons">Number of Persons</label>
+            <input type="number" id="persons" name="persons" min="1" value="1" required>
+        </div>
+
+        <div id="serviceSuggestions" class="service-suggestions" style="display:none; margin-top: 15px;">
+            <p id="hotelSuggestion"></p>
+            <p id="guideSuggestion"></p>
+            <p id="taxiSuggestion"></p>
+        </div>
+        <br><br>
+        <input type="submit" value="Book Now">  
+</form>
+<script src="script.js"></script>
+</body>
+</html>
+
